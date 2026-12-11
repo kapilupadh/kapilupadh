@@ -1,5 +1,5 @@
 # 💫 About Me:
-Frontend-focused web developer and 3rd-year **BCA student**.<br><br>- Self-taught in modern web development  <br>- Working with **HTML, CSS, JavaScript, React, Tailwind CSS, shadcn/ui**  <br>- Basic knowledge of **DBMS, C, and C++**  <br>- Currently learning **Backend development**<br><br>Always learning, building, and improving.<br>
+Frontend-focused web developer and 1st-year **Masters**.<br><br>- Self-taught in modern web development  <br>- Working with **HTML, CSS, JavaScript, React, Tailwind CSS, shadcn/ui**  <br>- Basic knowledge of **DBMS, C, and C++**  <br>- Currently learning **Backend development**<br><br>Always learning, building, and improving.<br>
 
 
 ## 🌐 Socials:
